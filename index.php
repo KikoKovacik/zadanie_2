@@ -171,7 +171,24 @@ https://templatemo.com/tm-612-parallax-starter
     </section>
 
     <!-- Footer -->
-     
+     <div class="php">
+        <?php
+
+$hour = date('H');
+
+if ($hour < 12) {
+    echo "<h3>Dobré ráno</h3>";
+}
+elseif ($hour < 18) {
+    echo "<h3>Dobrý deň</h3>";
+}
+else {
+    echo "<h3>Dobrý večer</h3>";
+}
+
+?>
+     </div>
+
     <footer id="templatemo-footer">
         <p>Copyright &copy; 2026 Your Company. Designed by <a href="https://templatemo.com" rel="nofollow" target="_blank">TemplateMo</a></p>
     </footer>
